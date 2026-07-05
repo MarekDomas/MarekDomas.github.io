@@ -30,11 +30,30 @@ body {
 header {
   max-width: 1000px;
   width: 100%;
-  text-align: center;
-  background-color: #3b4252; 
-  padding: 20px;             
-  margin-top: 20px;          
-  box-sizing: border-box;    
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 20px 10px;
+  margin-top: 20px;
+  border-bottom: 2px solid #4c566a; 
+  box-sizing: border-box;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #88c0d0; 
+}
+
+header nav a {
+  color: #d8dee9;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+header nav a:hover {
+  color: #a3be8c; 
 }
 
 h1, h2, h3 {
