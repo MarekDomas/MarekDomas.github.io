@@ -28,13 +28,20 @@ body {
 }
 
 header {
+  position: sticky;          
+  top: 0;                    
+  z-index: 100;             
+  background-color: #2e3440; 
+  
   max-width: 1000px;
   width: 100%;
   display: flex;
   justify-content: space-between; 
   align-items: center;
-  padding: 20px 10px;
-  margin-top: 20px;
+  
+  padding: 30px 10px 20px 10px; 
+  margin: 0;                 
+  
   border-bottom: 2px solid #4c566a; 
   box-sizing: border-box;
 }
@@ -172,4 +179,90 @@ a {
 
 a:hover {
   color: #8fbcbb;            
+}
+
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;    
+    align-items: center;       
+    gap: 16px;                 
+    padding: 15px 10px;
+  }
+
+  header nav {
+    display: flex;
+    flex-wrap: wrap;           
+    justify-content: center;
+  }
+
+  header nav a {
+    margin: 4px 10px;     
+  }
+}
+
+/* --- ABOUT ME SECTION --- */
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 300px; 
+  gap: 40px;
+  align-items: start;
+  padding: 20px 0;
+}
+
+.about-text p {
+  color: #d8dee9; 
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.about-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-image {
+  width: 100%;
+  /* max-width: 250px; */
+  /* height: 250px; */
+  max-height: 300px;
+  width: auto;
+  object-fit: cover;
+  border-radius: 4px; 
+  border: 2px solid #4c566a; 
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.tag {
+  background-color: #2e3440; 
+  color: #a3be8c;            
+  border: 1px solid #4c566a; 
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    grid-template-columns: 1fr; 
+    gap: 30px;
+  }
+  
+  .about-text {
+    text-align: center; 
+  }
+  
+  .about-profile {
+    order: -1; 
+  }
 }
