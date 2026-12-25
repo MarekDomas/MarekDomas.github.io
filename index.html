@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,40 +7,49 @@
     <link rel="icon" type="image/png" href="images/letter-c.png">
     <title>About me</title>
 </head>
-<body >
+<body>
     <header>
         <div class="logo">Marek Domas</div>
         <nav>
-            <a style="color: #a3be8c;" href="index.html">// whoami</a>
+            <a href="index.html" aria-current="page">// whoami</a>
             <a href="projects.html">// projects</a>
             <a href="https://www.linkedin.com/in/marek-domas/" target="_blank">// linkedin</a>
             <a href="https://github.com/MarekDomas" target="_blank">// github</a>
         </nav>
     </header>
+
     <main>
-<div class="about-container">
+        <div class="about-container">
+            <div class="about-text">
+                <h1>About Me</h1>
+                <p>Hey! I am Marek.</p>
+                <p>
+                    I currently attend the <b>Faculty of Information Technology</b> at the
+                    <b>Czech Technical University</b> with a specialisation in <b>Computer Engineering</b>.
+                </p>
+                <p>
+                    My main focus is on <b>embedded software</b>, but I don't mind getting dirty with
+                    hardware either. You can check my <a href="projects.html">projects</a> or contact
+                    me at marek.domas@gmail.com
+                </p>
+            </div>
 
-    <div class="about-text">
-        <h2>About Me</h2>
-        <p>Hey! I am Marek.</p>
-        <p>I currently attend the <b>Faculty of Information Technology</b> at the <b>Czech Technical University</b> with a specialisation in <b>Computer Engineering</b>.</p>
-        <p>My main focus is on <b>embedded software</b>, but I don't mind getting dirty with hardware either. You can check my <a href="projects.html">projects</a> or contact me at marek.domas@gmail.com</p>
-    </div>
-
-    <div class="about-profile">
-        <img class="profile-image" src="images/mark.png" alt="Marek Domas">
-        
-        <div class="tech-stack">
-            <span class="tag">C/C++</span>
-            <span class="tag">Embedded</span>
-            <span class="tag">C# and .NET</span>
-            <span class="tag">Linux</span>
+            <div class="about-profile">
+                <img class="profile-image" src="images/mark.png" alt="Marek Domas">
+                <div class="tech-stack">
+                    <span class="tag">C/C++</span>
+                    <span class="tag">Embedded</span>
+                    <span class="tag">C# and .NET</span>
+                    <span class="tag">Linux</span>
+                </div>
+            </div>
         </div>
-    </div>
-</div>
     </main>
-    <footer>
 
+    <footer>
+        <span>© <span id="year"></span> Marek Domas</span>
+        <a href="https://github.com/MarekDomas/myPage" target="_blank">// source</a>
     </footer>
+    <script src="footer.js"></script>
 </body>
 </html>
